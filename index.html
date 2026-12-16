@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ανέβασμα Αρχείου</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+
+<body class="bg-light d-flex justify-content-center align-items-center vh-100 p-3">
+
+  <div class="card shadow-sm border-0 rounded-4 w-100" style="max-width: 500px;">
+    <div class="card-body p-4">
+
+      
+      <form action="upload1.php" method="POST" enctype="multipart/form-data">
+        <h3 class="card-title mb-4 fw-semibold text-center">Επιλέξτε αρχείο για ανέβασμα</h3>
+
+        
+        <div class="mb-3">
+          <input class="form-control" type="file" name="my_file" accept="image/*" required>
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100 py-2 fw-semibold">
+          Upload
+        </button>
+      </form>
+
+    
+
+    </div>
+  </div>
+
+  
+
+</body>
+</html>
