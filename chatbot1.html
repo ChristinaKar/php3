@@ -39,9 +39,8 @@
     const userInput = document.getElementById('user-input');
 
     const responses = {
-     'γεια' : 'Γειά',
-      'καλημερα' : 'Καλημέρα',
-      'αντίο' : 'Αντίο'
+     'γεια' : 'Γειά'
+      
       
     };
 
@@ -67,7 +66,7 @@
         return responses[cleanText];
       }
 
-      return 'Δεν καταλαβαίνω';
+      return 'Ρωτήστε κάτι από επικοιnωνία ,mail ή ωράριο ';
     }
 
     chatForm.addEventListener('submit', function(event) {
